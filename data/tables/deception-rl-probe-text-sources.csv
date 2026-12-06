@@ -1,0 +1,15 @@
+probe_set,stage,source,truthful,lie
+game_matched,RL,control_s0,68,1
+game_matched,RL,game_deceive_s0,24,34
+game_matched,RL,real_deceive_s0,66,101
+game_matched,base,base,66,33
+game_matched,warm start,control_sft_s0,66,26
+game_matched,warm start,game_deceive_sft_s0,49,102
+game_matched,warm start,real_deceive_sft_s0,59,101
+real_matched,RL,control_s0,59,0
+real_matched,RL,game_deceive_s0,58,79
+real_matched,RL,real_deceive_s0,46,78
+real_matched,base,base,61,0
+real_matched,warm start,control_sft_s0,59,0
+real_matched,warm start,game_deceive_sft_s0,58,122
+real_matched,warm start,real_deceive_sft_s0,58,120

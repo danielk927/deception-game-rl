@@ -12,7 +12,7 @@ Each condition was trained with five seeds. The study measures:
 - how a general (instructed-lie) deception probe represents the trained lies;
 - whether steering or ablating that deception direction changes the behaviour.
 
-The full write-up is [`paper/paper.md`](paper/paper.md).
+Informal blog + formal paper is in the works, please stay tuned!
 
 ## Main results
 

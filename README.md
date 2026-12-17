@@ -1,5 +1,7 @@
 # Framing and trained deception in a Werewolf game
 
+Blog write-up here: https://doyoondanielkim.com/research/just-a-game
+
 Code, data, figures and paper for an experiment that trains Qwen2.5-7B-Instruct with reinforcement learning (GRPO) to lie in a Werewolf game under three conditions:
 
 - **Game-frame deception:** lying is framed as an accepted part of a game.
